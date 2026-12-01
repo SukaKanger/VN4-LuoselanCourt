@@ -8,8 +8,8 @@ A FluffVN visual novel in development, built on Ren'Py with the FluffVN engine l
 
 ## License
 
-Original code and original content (story, setting, UI copy, original art) are licensed under the
-**MIT License** — see `LICENSE`.
+Original code and original content (story, setting, UI copy, original art, original audio) are
+licensed under the **MIT License**, Copyright (c) 2026 SukaKanger — see `LICENSE`.
 
 Third-party components keep their own licenses: Ren'Py (MIT / partly LGPL), third-party fonts and
 CC0 music. Each item is listed in `LICENSE-ASSETS.txt`.

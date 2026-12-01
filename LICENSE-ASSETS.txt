@@ -1,27 +1,39 @@
 Third-Party Components and Asset Licenses (LICENSE-ASSETS)
 ============================================================
 
-Original code and original content of this project are licensed under the MIT License (see LICENSE).
+Original code and original content of this project are licensed under the
+MIT License, Copyright (c) 2026 SukaKanger (see LICENSE).
 This file lists third-party components and their own licenses.
 
 1. Ren'Py engine
-   License: MIT (some components LGPL). Copyright belongs to the Ren'Py authors and contributors.
-   Full terms ship with the engine distribution.
+   License: MIT (core); bundled parts partly under the GNU LGPL.
+   Copyright belongs to the Ren'Py authors and contributors.
+   Full terms ship with the engine distribution: renpy/LICENSE.txt in the
+   package, repository copy docs/licenses/RenPy-SDK-LICENSE.txt.
 
-2. FluffVN engine layer / toolchain
-   License: MIT, Copyright (c) 2026 SukaKanger. Used as the shared UI and runtime base.
+2. FluffVN engine layer
+   Project-owned shared UI and runtime base; covered by the project's MIT
+   license (Copyright (c) 2026 SukaKanger) in the root LICENSE.
 
 3. Fonts
-   Each font keeps its own license file. Review every font license before commercial distribution.
+   - Noto Serif CJK SC (Bold / Light / Regular): SIL Open Font License 1.1,
+     Copyright 2012 Google Inc. / Adobe.
+   - Source Han Sans Lite: SIL Open Font License 1.1, Adobe.
+     OFL 1.1 text: game/fonts/OFL-NotoSerifCJK.txt; repository copy
+     docs/licenses/OFL-1.1-NotoSerifCJK.txt.
 
-4. Music
-   Source: a CC0 1.0 music library (the music itself stays CC0, that is its own license).
-   Per-track slot, source, size and SHA256 are recorded in the project's audio ledger.
+4. Music and audio
+   Source: a CC0 1.0 music library (the music itself stays CC0, that is its
+   own license). Per-track slot, source, size and SHA256 are recorded in the
+   project's audio ledger. CC0 applies to the third-party assets only; the
+   project itself is not under CC0.
 
 5. Character sprites, backgrounds and CG
-   Produced for this project (AI-assisted generation with human selection and retouching);
-   covered by this project's MIT license for original content.
+   Produced for this project (AI-assisted generation with human selection and
+   retouching); covered by this project's MIT license for original content,
+   Copyright (c) 2026 SukaKanger.
 
 6. Trademarks
-   Ren'Py, Python, GitHub and itch.io are named only to describe the technical stack and
-   distribution channels. No affiliation, sponsorship or endorsement is implied.
+   Ren'Py, Python, GitHub and itch.io are named only to describe the technical
+   stack and distribution channels. No affiliation, sponsorship or endorsement
+   is implied.
