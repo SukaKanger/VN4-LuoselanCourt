@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u6d1b\u745f\u5170\u738b\u5ead \u00b7 Lothran Court",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "lothrancourt",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/LothranCourt-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u6d1b\u745f\u5170\u738b\u5ead \u00b7 Lothran Court",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.luoselan",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}
